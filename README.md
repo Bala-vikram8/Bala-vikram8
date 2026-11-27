@@ -3,7 +3,7 @@
 **AI / Forward Deployed Engineer** in Chicago. I build and deploy LLM and agent systems: agent evaluation and observability, LLM infrastructure, and full-stack apps. I bring a background in data and analytics work in healthcare, retail, and insurance.
 
 📄 **IEEE published:** Clinical AI governance (IEEE SmartNets 2026)
-📬 balavikramvts1995@gmail.com · [LinkedIn](https://www.linkedin.com/in/bala-vikram-tadikonda/)
+📬 balavikramtadikonda@gmail.com · [LinkedIn](https://www.linkedin.com/in/bala-vikram-tadikonda/)
 
 ---
 
