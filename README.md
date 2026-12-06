@@ -1,6 +1,6 @@
 # Hi, I'm Bala Vikram Tadikonda 👋
 
-**AI / Forward Deployed Engineer** in Chicago. I build and deploy LLM and agent systems: agent evaluation and observability, LLM infrastructure, and full-stack apps. I bring a background in data and analytics work in healthcare, retail, and insurance.
+I'm an AI Engineer with 6+ years of experience across data analytics, machine learning and applied AI.I focus on building reliable AI applications that connect large language models, enterprise data and existing business systems to solve real operational problems.My interests include Generative AI, Hybrid RAG, agentic workflows, backend engineering, production machine learning and AI reliability.I approach engineering by understanding the customer's problem first, selecting the appropriate technology and taking ownership of the solution from discovery through deployment. Currently exploring opportunities in **AI Engineering, Forward Deployed Engineering and Applied AI**.
 
 📄 **IEEE published:** Clinical AI governance (IEEE SmartNets 2026)
 📬 balavikramtadikonda@gmail.com · [LinkedIn](https://www.linkedin.com/in/bala-vikram-tadikonda/)
@@ -21,24 +21,48 @@
 
 ## 💼 Experience
 
-**Senior Data Analyst — Walgreens, USA** · *Apr 2025 –  Aug 2026*
-- Built **Power BI** dashboards (DAX, Power Query) improving claims handling efficiency by **18%** across 60+ analysts.
-- Built **Azure Synapse + Snowflake** pipelines integrating 20+ sources, processing **50M+ monthly transactions** across 3 business units.
-- Deployed **Snowpark Python** for real-time supply chain and IoT refrigeration monitoring; set up **Azure DevOps CI/CD** for Snowpark deployments with automated testing and UAT sign-off.
-- Built **BigQuery + Looker Studio** analytics for drug performance tracking and loss prevention.
-- Drove **9.6%** customer retention improvement with **Databricks** churn forecasting models (scikit-learn, gradient boosting).
+### AI Engineer | Walgreens, USA
+*April 2025 to Present*
 
-**Data Analyst — Bytes Technolab INC, India** · *Sep 2021 – Sep 2023*
-- Built ETL pipelines (**Informatica, Talend, Airflow, dbt**) orchestrating 100+ weekly jobs, cutting processing time **40%** and saving **$6K annually**.
-- Tuned a 2TB+ **AWS Redshift** warehouse, cutting query runtimes from minutes to under 30 seconds.
-- Built containerized ML pipelines (**Docker, TensorFlow, Keras**) for healthcare AI diagnostics.
-- Built **Kafka** consumers for real-time patient vitals analysis feeding **Grafana** clinical monitoring dashboards.
-- Reduced fraudulent payouts by **$12K annually** with Python ML models in claims review pipelines.
+* Build enterprise Generative AI applications using **Python, LLMs, Hybrid RAG, semantic search, embeddings and contextual reranking**.
 
-**Business Analyst — Bytes Technolab INC, India** · *Sep 2018 – Sep 2021*
-- Wrote BRDs/FRDs and Jira user stories, reducing mid-sprint scope churn **30%** across 12 releases.
-- Built Tableau, Excel, and Power BI dashboards, improving leadership response speed to market changes by **25%**.
-- Led UAT with **95%** post-release user satisfaction across 10+ builds.
+* Translate complex customer requirements into scalable AI solutions through **technical discovery, solution architecture, system integration and production deployment**.
+
+* Develop intelligent workflow automation using **LangGraph, tool calling, FastAPI and enterprise APIs**, incorporating deterministic business rules, structured outputs and human oversight.
+
+* Engineer scalable data processing and machine learning pipelines using **Azure Databricks, PySpark, Delta Lake and MLflow** for demand forecasting and operational intelligence.
+
+* Implement AI evaluation and reliability frameworks covering **retrieval accuracy, groundedness, response validation, regression testing and production monitoring**.
+
+* Support enterprise application integration, automated testing, CI/CD, root cause analysis and continuous improvement through stakeholder feedback.
+
+### Data Scientist | Sind Technologies, India
+*September 2021 to September 2023*
+
+* Developed predictive machine learning solutions for customer churn prediction and retention intelligence using **Python, SQL, Scikit learn, XGBoost and Random Forest**.
+
+* Built NLP applications using **TF IDF, BERT, Hugging Face Transformers and PyTorch** to support automated customer request classification and intelligent routing.
+
+* Developed reusable data preprocessing, feature engineering and model evaluation pipelines, incorporating classification metrics, hyperparameter optimization and model explainability.
+
+* Integrated machine learning models into enterprise applications using **FastAPI, REST APIs, Docker and MLflow**.
+
+* Supported production machine learning workflows through experiment tracking, model versioning, automated testing, deployment and performance monitoring.
+
+* Collaborated with business stakeholders and engineering teams to translate customer requirements into practical machine learning solutions.
+
+### Data Analyst | Aadya Infotechs, India
+*September 2018 to September 2021*
+
+* Developed interactive business intelligence dashboards using **SQL, Python, Power BI, DAX and Power Query** to analyze ecommerce sales, customer behavior and operational performance.
+
+* Built automated **ETL pipelines** to consolidate transactional, CRM and marketing data from multiple business systems.
+
+* Conducted customer segmentation, sales trend analysis, conversion funnel analysis and marketing performance evaluation to support business decisions.
+
+* Implemented data quality validation, reconciliation, dimensional modeling and SQL query optimization to improve reporting reliability.
+
+* Collaborated with business stakeholders to understand requirements, define KPIs and deliver customized analytical solutions.
 
 ---
 
@@ -54,24 +78,31 @@
 
 ## 🛠️ Tech Stack
 
-- **AI / LLM:** Anthropic Claude API, OpenAI-compatible APIs, LLM-as-a-judge evaluation, RAG monitoring, LangChain
-- **Backend:** Python, FastAPI, TypeScript, Next.js, Node.js
-- **Data:** PostgreSQL (Drizzle ORM), SQL, Snowflake, BigQuery, AWS Redshift, Azure Synapse, dbt, Airflow, Kafka, Databricks, PySpark
-- **Infra / DevOps:** Docker, Docker Compose, GitHub Actions, Azure DevOps, AWS, Azure
-- **Testing:** pytest, Vitest
-- **Dashboards:** Streamlit, Power BI, Tableau, Looker Studio, Grafana
+- * **Programming:** Python, SQL, PySpark, R
+- **Generative AI & LLMs:** OpenAI API, Azure OpenAI, Large Language Models, Hybrid RAG, Agentic AI, Tool Calling, Prompt Engineering, Structured Outputs
 
----
+- **AI Frameworks:** LangChain, LangGraph, Hugging Face Transformers, Sentence Transformers, PyTorch, TensorFlow, Scikit learn
 
-## 📊 Other Data & Analytics Work
-- [Predictive Fleet Maintenance & Risk](https://github.com/Bala-vikram8/Fleet-Risk-Prediction-Analytics): R (Random Forest, XGBoost) on 350K+ vehicle records, with a Tableau dashboard.
-- [NYC Traffic Crash Analysis (TDSP)](https://github.com/Bala-vikram8/TDSP_Crash_Analysis): Python, R, and Power BI on 1M+ crash records, with USDOT and the National Student Data Corps.
-- [Retail Theft Analysis, Chicago](https://github.com/Bala-vikram8/Retail_Theft_Analysis_Chicago) · [Cloud Kitchen Analytics](https://github.com/Bala-vikram8/cloud-kitchen-analytics) · [Real-Time Crypto Analytics (Snowflake)](https://github.com/Bala-vikram8/Real-Time-Crypto-Market-Analytics-Project-with-Python-Snowflake)
+- **Retrieval & Vector Search:** Azure AI Search, pgvector, FAISS, BM25, Embeddings, Semantic Search, Contextual Reranking
+
+- **Machine Learning:** XGBoost, LightGBM, Random Forest, Logistic Regression, BERT, Predictive Modeling, Time Series Forecasting, SHAP
+
+- **Backend & Integration:** FastAPI, REST APIs, Pydantic, PostgreSQL, API Integration, Workflow Orchestration, State Management, Idempotency
+
+- **AI Evaluation & Reliability:** RAGAS, Groundedness Evaluation, Recall@K, Structured Output Validation, AI Guardrails, Model Monitoring, OpenTelemetry
+
+- **Cloud & Data Engineering:** Microsoft Azure, Azure Databricks, Apache Spark, Delta Lake, ETL/ELT, Feature Engineering, Data Quality Testing
+
+- **MLOps & DevOps:** MLflow, Docker, Git, GitHub, Azure DevOps, CI/CD, Model Registry, Experiment Tracking
+
+- **Testing & Debugging:** Pytest, Unit Testing, Integration Testing, Regression Testing, Root Cause Analysis
+
+- **Analytics & Visualization:** Power BI, DAX, Power Query, Tableau, Pandas, NumPy, Excel
+
+- **Solution Engineering:** Technical Discovery, Customer Requirements, Solution Architecture, Enterprise Integration, Production Deployment
 
 ---
 
 ## 🌐 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bala-vikram-tadikonda/)
-[![Tableau](https://img.shields.io/badge/Tableau-10A6D5?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/balavikramtadikonda)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@bablutadikonda1812)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/BalaVikram1995)
