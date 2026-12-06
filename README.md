@@ -10,6 +10,18 @@ Open to **AI Engineer, Forward Deployed Engineer and Applied AI Engineer** oppor
 
 [LinkedIn](https://www.linkedin.com/in/bala-vikram-tadikonda/) · [Email](mailto:balavikramtadikonda@gmail.com) · [IEEE publication](https://ieeexplore.ieee.org/document/11604692)
 
+## Current Focus
+
+**Currently working on:** Agent Assurance Control Plane, AI agent reliability, intelligent workflow automation and independent outcome verification.
+
+**Open to collaboration:** Agentic AI, Hybrid RAG, AI evaluation, enterprise integrations and open source AI reliability projects.
+
+**Currently exploring:** Cloud deployment, MCP integrations, distributed systems and production observability.
+
+**Ask me about:** Python, LLMs, FastAPI, Hybrid RAG, agentic workflows, machine learning and AI evaluation.
+
+**Fun fact:** I enjoy investigating why AI systems fail just as much as building systems that work.
+
 ## Featured Engineering Projects
 
 | Project | Engineering focus | Demo and verification |
@@ -97,6 +109,14 @@ The featured portfolio includes reproducible local applications, containerized s
 * **M.S. Business Analytics**, DePaul University, Chicago · GPA 3.80/4.00 · Dean's Award
 * **B.Tech Computer Science Engineering**, SRK Institute of Technology, India · GPA 3.66
 
-## Connect
+## GitHub Activity
 
-[LinkedIn](https://www.linkedin.com/in/bala-vikram-tadikonda/) · [Email](mailto:balavikramtadikonda@gmail.com) · [X](https://x.com/BalaVikram1995)
+![GitHub contribution statistics](https://github-readme-stats.shion.dev/api?username=Bala-vikram8&theme=blue_navy&hide_border=true&include_all_commits=true&count_private=true)
+
+![Repository language distribution](https://github-readme-stats.shion.dev/api/top-langs/?username=Bala-vikram8&theme=blue_navy&hide_border=true&layout=compact)
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bala-vikram-tadikonda)
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/BalaVikram1995)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:balavikramtadikonda@gmail.com)
