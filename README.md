@@ -78,7 +78,7 @@ I'm an AI Engineer with 6+ years of experience across data analytics, machine le
 
 ## 🛠️ Tech Stack
 
-- * **Programming:** Python, SQL, PySpark, R
+- **Programming:** Python, SQL, PySpark, R
 - **Generative AI & LLMs:** OpenAI API, Azure OpenAI, Large Language Models, Hybrid RAG, Agentic AI, Tool Calling, Prompt Engineering, Structured Outputs
 
 - **AI Frameworks:** LangChain, LangGraph, Hugging Face Transformers, Sentence Transformers, PyTorch, TensorFlow, Scikit learn
